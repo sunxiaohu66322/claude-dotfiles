@@ -1,0 +1,36 @@
+# 白名单模式：忽略一切，逐步放行要同步的文件
+
+# 忽略一切
+*
+
+# 逐步放行
+!.gitignore
+!CLAUDE.md
+!RTK.md
+
+# 记忆
+!memory/
+!memory/**
+
+# 项目记忆（只同步 memory 子目录和 MEMORY.md）
+!projects/
+!projects/*/
+!projects/*/memory/
+!projects/*/memory/**
+!projects/*/MEMORY.md
+
+# 技能、hooks、agents、commands、rules
+!skills/
+!skills/**
+!hooks/
+!hooks/**
+!agents/
+!agents/**
+!commands/
+!commands/**
+!rules/
+!rules/**
+
+# 同步脚本
+!claude-sync.sh
+!switch-claude-symlink.sh
