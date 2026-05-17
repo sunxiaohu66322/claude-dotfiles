@@ -3,7 +3,15 @@
 # 用法: claude-sync {sync|push|pull|status|report}
 
 DOTFILES="$HOME/dotfiles"
-CLAUDE_DIR="$DOTFILES"
+# 自动判断仓库位置：107 上是 ~/dotfiles，Windows 上是 ~/dotfiles/claude
+if [ -d "$DOTFILES/.git" ]; then
+    CLAUDE_DIR="$DOTFILES"
+elif [ -d "$DOTFILES/claude/.git" ]; then
+    CLAUDE_DIR="$DOTFILES/claude"
+else
+    echo "ERROR: Git repo not found in $DOTFILES or $DOTFILES/claude"
+    exit 1
+fi
 REPO_URL="https://github.com/sunxiaohu66322/claude-dotfiles.git"
 
 if [ ! -d "$CLAUDE_DIR/.git" ]; then
