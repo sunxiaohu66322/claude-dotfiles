@@ -3,7 +3,7 @@
 # 用法: claude-sync {sync|push|pull|status|report}
 
 DOTFILES="$HOME/dotfiles"
-CLAUDE_DIR="$DOTFILES/claude"
+CLAUDE_DIR="$DOTFILES"
 REPO_URL="https://github.com/sunxiaohu66322/claude-dotfiles.git"
 
 if [ ! -d "$CLAUDE_DIR/.git" ]; then
