@@ -4,3 +4,4 @@
 - [模型路由表](model-routing.md) — 讯飞/MiniMax/DeepSeek 各角色映射
 - [Windows重装恢复清单](windows-restore-checklist.md) — 3号机(103) 主机软件/配置/启动项/PATH完整记录
 - [Windows重装前备份手册](windows-reinstall-prep.md) — 重装前12步完整备份操作+恢复脚本，供Windows端Claude Code执行
+- [Hermes state.db迁移](hermes-state-db-migration.md) — state.db+sessions移至HDD符号链接，WAL/shm注意事项，系统/用户级服务冲突
