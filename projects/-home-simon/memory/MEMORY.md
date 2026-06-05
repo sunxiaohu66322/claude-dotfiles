@@ -1,3 +1,4 @@
+- [SSH无密码互连](ssh-passwordless-interconnect.md) — 101/102/103三台机器SSH密钥配置、连接命令、故障排查
 - [局域网拓扑](network-topology.md) — 1号机(101/Linux) 2号机(102/Win) 3号机(103/Win) IP/角色映射
 - [远程控制流程](remote-control-workflow.md) — 向日葵传命令换行问题+SSH控制2号机方案
 - [并行Agent偏好](parallel-agent-preference.md) — 自动拆分并行任务用多Agent执行，不等用户指示
@@ -6,3 +7,4 @@
 - [Windows重装前备份手册](windows-reinstall-prep.md) — 重装前12步完整备份操作+恢复脚本，供Windows端Claude Code执行
 - [Hermes state.db迁移](hermes-state-db-migration.md) — state.db+sessions移至HDD符号链接，WAL/shm注意事项，系统/用户级服务冲突
 - [SSH连接教训](ssh-connection-lessons.md) — 必须用SSH别名连接，不要手动拼IP+用户名
+- [共享盘位置](shared-drive-location.md) — Windows共享盘(Y:)在Linux上的挂载路径 `/mnt/court_storage/shared/`
